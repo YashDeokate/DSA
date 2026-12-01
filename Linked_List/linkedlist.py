@@ -1,4 +1,4 @@
-class ListNode:
+class node:
     def __init__(self, data):
         self.data = data
         self.next = None
@@ -11,7 +11,7 @@ class MyLinkedList:
     # Create linked list
     def create(self, values):
         for value in values:
-            new_node = ListNode(value)
+            new_node = node(value)
 
             if self.head is None:
                 self.head = new_node
@@ -110,7 +110,7 @@ ll.create([10, 20, 30, 40, 50])
 
 ll.traverse()
 
-ll.insert_at(2, 25)
+ll.insert_at(2, (25))
 ll.traverse()
 
 ll.find_middle()

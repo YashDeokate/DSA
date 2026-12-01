@@ -60,6 +60,7 @@ class BST:
         while temp:
             if key==temp.data:
                 return True
+                print("found in bst: ", temp.data)
             elif key<temp.data:
                 temp=temp.left
             else:

@@ -96,7 +96,6 @@ class BST:
             temp=temp.right
         print("\nMax: ", temp.data)
 
-    
 
 b1=BST()
 b1.insert(Node(100))
