@@ -42,7 +42,6 @@ class BST:
                 return rt.right
             if rt.right is None: #Node with left child only
                 return rt.left  
-            
             # node having both left and right child 
             succ=self.get_successor(rt)
             rt.data=succ.data

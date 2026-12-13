@@ -1,7 +1,5 @@
 #Hospital Management System
 
-
-
 class Node:
     def __init__(self,name,id,pr):
         self.name=name
